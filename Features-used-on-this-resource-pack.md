@@ -3,6 +3,8 @@ Minecraft Reimagined uses those 3 key features, and there're mods that do have t
 - Custom Colors
 - Custom Entity Models
 - Connected Textures
+- Custom Skybox
+- **[Core Shader support for Sodium](https://modrinth.com/project/G8yJPRdl)**
 
 # **Recommended Mods for Fabric:**
 
