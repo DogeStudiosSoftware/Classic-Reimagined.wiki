@@ -7,8 +7,3 @@ The minimum requirements are set for both resource pack functionality and core s
 - **GPU:** Any GPU compatible with OpenGL 4.6 or higher
 - **Minecraft Java Edition Version:** 1.20.2 or higher
 - [Classic Reimagined for Sodium](https://modrinth.com/project/pA8H0yFe) (only if you're using Sodium)
-### Resource pack features needed
-- **CEM**
-- **Custom Colors**
-- **Custom Skybox**
-- **[Core Shader support for Sodium](https://modrinth.com/project/G8yJPRdl)**
