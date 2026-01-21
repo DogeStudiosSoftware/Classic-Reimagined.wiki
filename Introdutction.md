@@ -1,4 +1,0 @@
-**Classic Reimagined** is a thoughtfully crafted Resource Pack that elevates the nostalgic charm of the original game while introducing subtle enhancements to its visual design. It preserves the iconic blocky aesthetic that longtime players love, but refines textures for a smoother, more cohesive look.
-
-## Design philosophy 
-Classic Reimagined is designed with natural elements like terrain, foliage, and water gain added intricacy, making exploration feel more immersive without overwhelming the classic simplicity. Architecture and topography are gently upgraded, allowing for more detailed builds and landscapes that still feel true to Minecraft’s roots.
