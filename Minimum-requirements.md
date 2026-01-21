@@ -8,4 +8,4 @@ The minimum requirements are set for both resource pack functionality and core s
 - **Minecraft Java Edition Version:** 1.20.2 or higher
 - [Classic Reimagined for Sodium](https://modrinth.com/project/pA8H0yFe) (only if you're using Sodium)
 ## **Supported Hardware**
-![Replace this with a description](https://cdn.modrinth.com/data/cached_images/e12f0c6a6dd7c989c7cd636b9e6884aef742edf3_0.webp)
+![alt](https://cdn.modrinth.com/data/cached_images/564a51b501aa1b33f74d2ff9fe7f418579e03a9b.png)
