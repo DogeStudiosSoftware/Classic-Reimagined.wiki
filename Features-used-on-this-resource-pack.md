@@ -1,5 +1,3 @@
-# Features used on this resource pack:
-
 - Custom Colors
 - Custom Entity Models
 - Connected Textures
