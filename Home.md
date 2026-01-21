@@ -4,5 +4,5 @@ Thanks for using Classic Reimagined, if you like this resource pack and would li
 
 If you have any issues you want to report, do it [here](https://github.com/DogeStudiosMaster/Classic-Reimagined/issues).
 
-# You can find all the WIKI pages on the SIDEBAR on the right --->
+## You can find all the WIKI pages on the SIDEBAR on the right --->
 Don't forget to also click on show more pages at the bottom.
