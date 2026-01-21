@@ -24,14 +24,14 @@ Classic Reimagined 8 follows the [Long-term](https://github.com/DogeStudiosMaste
 2027/10/14
 
 # Deprecated Releases
-## Better Default 6.2 for 1.19.4
-## Better Default 6.1 for 1.19.3
-## Better Default 6 for 1.19
-## Better Default 5 for 1.18
-## Better Default 4 for 1.17
-## Better Default 3.1 for 1.16.2
-## Better Default 3 for 1.16
-## Better Default 2 for 1.15
-## Better Default 1.1a for 1.14
-## Better Default 1.1 for 1.13
-## Better Default for Minecraft 1.11+
+### Better Default 6.2 for 1.19.4
+### Better Default 6.1 for 1.19.3
+### Better Default 6 for 1.19
+### Better Default 5 for 1.18
+### Better Default 4 for 1.17
+### Better Default 3.1 for 1.16.2
+### Better Default 3 for 1.16
+### Better Default 2 for 1.15
+### Better Default 1.1a for 1.14
+### Better Default 1.1 for 1.13
+### Better Default for Minecraft 1.11+
