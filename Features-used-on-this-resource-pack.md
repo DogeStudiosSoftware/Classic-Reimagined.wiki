@@ -1,3 +1,5 @@
+Minecraft Reimagined uses those 3 key features, and there're mods that do have those features and can be used to enhance the Classic Reimagined experience beyond what Minecraft Vanilla.
+
 - Custom Colors
 - Custom Entity Models
 - Connected Textures
